@@ -1,7 +1,14 @@
 # Download Packages:
 * Download the newest version of nodeJS
+_nvm - node version manager_
+`nvm install v22.11.0`
+`nvm use v22.11.0`
+
 * Download the newest version of AngularCLI
+`npm install -g @angular/cli`
+
 * Download the cursor for AI coding
+[Cursor website](https://www.cursor.com/)
 
 ## Cursor Configuration
 

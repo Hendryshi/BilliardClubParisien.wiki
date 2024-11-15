@@ -10,6 +10,9 @@ _nvm - node version manager_
 * Download the cursor for AI coding
 [Cursor website](https://www.cursor.com/)
 
+* Download Github Desktop
+[github desktop link](https://desktop.github.com/download/)
+
 ## Cursor Configuration
 
 ![image](https://github.com/user-attachments/assets/99b0808c-2186-4678-9e6e-363916662ce7)

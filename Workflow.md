@@ -6,8 +6,6 @@ Main分支是最新最稳定的dev版本
 
 开发并checkin到远程分支，然后pullrequest到main 
 
- 
-
 每个主版本有一个1.x的分支 
 
 每个分支有1.x.x的tag 

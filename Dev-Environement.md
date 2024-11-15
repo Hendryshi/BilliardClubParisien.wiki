@@ -54,4 +54,6 @@ Always respond in 中文
 * Angular Language Service
 * Angular Snippets
 * Material Icon Theme
+* C# Dev kit
+* Material Icon Theme
     

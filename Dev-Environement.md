@@ -49,4 +49,9 @@ Always respond in 中文
 
 \## 设计要求
 你具有出色的审美，是google工作20年的设计师，为用户做出符合谷歌审美的视觉设计
+
+## Cursor extension to install
+* Angular Language Service
+* Angular Snippets
+* Material Icon Theme
     

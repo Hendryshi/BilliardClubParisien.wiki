@@ -66,4 +66,8 @@ Always respond in 中文
 * Material Icon Theme
 * C# Dev kit
 * Material Icon Theme
-    
+
+# Run front Angular project
+`npm intall`
+
+`ng serve`

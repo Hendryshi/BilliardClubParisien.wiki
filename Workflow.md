@@ -1,4 +1,4 @@
-### 主仓库：https://github.com/Hendryshi/BilliardClubParisien 
+主仓库：https://github.com/Hendryshi/BilliardClubParisien 
 
 Main分支是最新最稳定的dev版本 
 

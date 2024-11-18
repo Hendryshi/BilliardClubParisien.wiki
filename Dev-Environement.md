@@ -71,3 +71,9 @@ Always respond in 中文
 `npm intall`
 
 `ng serve`
+
+# Git operation
+## revert to specific version of main
+`git reset --hard ba808e9`
+
+`git push origin main --force`

@@ -1,3 +1,16 @@
+# Frontend
+
+## Update swagger
+
+* copy the newest swagger.json to root directory
+* Install generator
+`npm install @openapitools/openapi-generator-cli -D`
+* make sure Jave is installed `java -version`
+* run `npm run generate-api`
+
+
+
+
 # Backend
 
 ## Update database

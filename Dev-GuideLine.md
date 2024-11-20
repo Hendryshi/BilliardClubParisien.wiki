@@ -7,7 +7,7 @@
 `npm install @openapitools/openapi-generator-cli -D`
 * make sure Jave is installed `java -version`
 * run `npm run generate-api`
-
+* replace the basePath in all *.service.ts: `protected basePath: string = environment.apiUrl;`
 
 
 
